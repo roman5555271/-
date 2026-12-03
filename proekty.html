@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>БелТАСП | Проекты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 30 30" fill="none">
+                    <path d="M3.75 21.25L15 27.5L26.25 21.25V17.5L15 23.75L3.75 17.5V13.75L15 20L26.25 13.75V10L15 16.25L3.75 10L15 3.75L21.7725 7.5125"
+                          stroke="url(#paint0_linear_437_4)" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="paint0_linear_437_4" x1="15" y1="3.75" x2="15" y2="27.5"
+                                        gradientUnits="userSpaceOnUse">
+                            <stop offset="0.245192" stop-color="#EFEDEF"/>
+                            <stop offset="0.913462" stop-color="#6EAD3A"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="header__logo-text-box">
+                    <p class="header__logo-title">
+                        БелТАСП
+                    </p>
+                    <p class="header__logo-subtitle">
+                        Строительная компания, Минск
+                    </p>
+                </div>
+            </a>
+            <div class="header__btn-box">
+                <a href="organizatsiyam.html" class="header__btn">
+                    Организациям
+                </a>
+                <hr>
+                <a href="fizicheskim-litsam.html" class="header__btn">
+                    Физлицам
+                </a>
+            </div>
+            <nav class="nav">
+                <a href="proekty.html" class="nav__item">
+                    Проекты
+                </a>
+                <a href="o-kompanii.html" class="nav__item">
+                    О компании
+                </a>
+                <a href="kontakty.html" class="nav__item">
+                    Контакты
+                </a>
+            </nav>
+            <div class="header__link-box">
+                <a href="tel:+375297087245" class="header__link">
+                    +375 29 708 72 45
+                </a>
+                <a href="vakansii.html" class="header__link">
+                    Вакансии
+                </a>
+                <a href="#" class="header__link">
+                    Обсудить объект
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu" id="menu">
+                <nav class="menu__nav">
+                    <a href="proekty.html" class="nav__item">
+                        Проекты
+                    </a>
+                    <a href="o-kompanii.html" class="nav__item">
+                        О компании
+                    </a>
+                    <a href="kontakty.html" class="nav__item">
+                        Контакты
+                    </a>
+                </nav>
+                <a href="tel:+375297087245" class="header__link">
+                    +375 29 708 72 45
+                </a>
+                <a href="vakansii.html" class="header__link">
+                    Вакансии
+                </a>
+                <a href="#" class="header__link">
+                    Обсудить объект
+                </a>
+                <div class="menu__btn-box">
+                    <a href="organizatsiyam.html" class="header__btn">
+                        Организациям
+                    </a>
+                    <hr>
+                    <a href="fizicheskim-litsam.html" class="header__btn">
+                        Физлицам
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<section class="hero-page">
+    <div class="container">
+        <div class="hero-page__inner">
+            <div class="breadcrumbs">
+                <a href="index.html" class="breadcrumbs__link">
+                    Главная
+                </a>
+                <span> / </span>
+                <p class="breadcrumbs__position">
+                    Наши проекты
+                </p>
+            </div>
+            <div class="hero-page__content">
+                <h1 class="hero-page__title">
+                    Наши <span>проекты</span>
+                </h1>
+                <p class="hero-page__text">
+                    Надёжный партнёр
+                    в строительстве
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="projects-filter">
+    <div class="container">
+        <div class="projects-filter__tabs" role="group" aria-label="Фильтр проектов">
+            <button class="projects-filter__tab projects-filter__tab--active" data-filter="all" type="button"
+                    aria-pressed="true">Все проекты
+            </button>
+            <button class="projects-filter__tab" data-filter="residential" type="button" aria-pressed="false">Жилые
+                комплексы
+            </button>
+            <button class="projects-filter__tab" data-filter="public" type="button" aria-pressed="false">Общественные
+                объекты
+            </button>
+            <button class="projects-filter__tab" data-filter="private" type="button" aria-pressed="false">Частные дома
+            </button>
+        </div>
+        <div class="project__items">
+            <a href="shkola.html" class="project__item" data-category="public">
+                <img src="images/project/1.jpg" alt="Дошкольное учреждение образования №7" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Минск</p>
+                    <p class="project__info-title">Дошкольное учреждение образования №7</p>
+                </div>
+            </a>
+            <a href="novaya-borovaya.html" class="project__item" data-category="residential">
+                <img src="images/project/2.jpg" alt="Жилая застройка «Новая Боровая»" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Минск</p>
+                    <p class="project__info-title">Жилая застройка «Новая Боровая»</p>
+                </div>
+            </a>
+            <a href="severny-bereg.html" class="project__item" data-category="residential">
+                <img src="images/project/3.jpg" alt="Экспериментальный многофункциональный комплекс «Северный берег»"
+                     class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Минск</p>
+                    <p class="project__info-title">Экспериментальный многофункциональный комплекс «Северный берег»</p>
+                </div>
+            </a>
+            <a href="minsk-mir.html" class="project__item" data-category="residential">
+                <img src="images/project/4.jpg" alt="Жилой комплекс «Минск-Мир»" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Минск</p>
+                    <p class="project__info-title">Жилой комплекс «Минск-Мир»</p>
+                </div>
+            </a>
+            <a href="uyutny.html" class="project__item" data-category="residential">
+                <img src="images/project/5.jpg" alt="Комплекс жилой застройки «Уютный»" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Минск</p>
+                    <p class="project__info-title">Комплекс жилой застройки «Уютный»</p>
+                </div>
+            </a>
+            <a href="braslav.html" class="project__item" data-category="public">
+                <img src="images/project/6.jpg"
+                     alt="Реконструкция административного здания Национального парка «Браславские озёра»"
+                     class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Браслав, ул. Дачная, 1</p>
+                    <p class="project__info-title">Реконструкция административного здания Национального парка
+                        «Браславские озёра»</p>
+                </div>
+            </a>
+            <a href="proekt-doma.html" class="project__item" data-category="private">
+                <img src="images/project/7.jpg" alt="Индивидуальный жилой дом" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Подгрушье</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Корник».</p>
+                </div>
+            </a>
+            <a href="proekt-kottedzha.html" class="project__item" data-category="private">
+                <img src="images/project/8.jpg" alt="Частный жилой дом" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Подгрушье</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Декоративная отделка фасада «Кирпич».</p>
+                </div>
+            </a>
+            <a href="proekt-taunhausa.html" class="project__item" data-category="private">
+                <img src="images/project/9.jpg" alt="Загородный дом" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Подгрушье</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Корник».</p>
+                </div>
+            </a>
+            <a href="proekt-zagorodnogo-doma.html" class="project__item" data-category="private">
+                <img src="images/project/10.jpg" alt="Частный дом с декоративной отделкой фасада" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">д.</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Декоративная отделка фасада «Кирпич».</p>
+                </div>
+            </a>
+            <a href="house-project.html" class="project__item" data-category="private">
+                <img src="images/project/11.jpg" alt="Частный дом с декоративной отделкой фасада" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">д.</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Венецианка».</p>
+                </div>
+            </a>
+            <a href="proekt-sovremennogo-doma.html" class="project__item" data-category="private">
+                <img src="images/project/12.jpg" alt="Частный дом с декоративной отделкой фасада" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">Прилуки</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Шуба»</p>
+                </div>
+            </a>
+            <a href="proekt-dvuhetazhnogo-doma.html" class="project__item" data-category="private">
+                <img src="images/project/13.jpg" alt="Частный дом с декоративной отделкой фасада" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">д.</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Корник».</p>
+                </div>
+            </a>
+            <a href="proekt-doma-s-garazhom.html" class="project__item" data-category="private">
+                <img src="images/project/14.jpg" alt="Частный дом с декоративной отделкой фасада" class="project__img">
+                <div class="project__info">
+                    <p class="project__info-town">д.</p>
+                    <p class="project__info-title">Утепление фасада минеральной ватой.
+                        Отделка декоративной штукатуркой «Корник».</p>
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__inner">
+            <div class="footer__items">
+                <div class="footer__item">
+                    <a href="index.html" class="header__logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 30 30"
+                             fill="none">
+                            <path d="M3.75 21.25L15 27.5L26.25 21.25V17.5L15 23.75L3.75 17.5V13.75L15 20L26.25 13.75V10L15 16.25L3.75 10L15 3.75L21.7725 7.5125"
+                                  stroke="url(#paint0_linear_437_4)" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="paint0_linear_437_4" x1="15" y1="3.75" x2="15" y2="27.5"
+                                                gradientUnits="userSpaceOnUse">
+                                    <stop offset="0.245192" stop-color="#EFEDEF"/>
+                                    <stop offset="0.913462" stop-color="#6EAD3A"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="header__logo-text-box">
+                            <p class="header__logo-title">
+                                БелТАСП
+                            </p>
+                            <p class="header__logo-subtitle">
+                                Строительная компания, Минск
+                            </p>
+                        </div>
+                    </a>
+                </div>
+                <div class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Контакты <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <a href="tel:+375297087245" class="footer__phone">+375 29 708 72 45</a>
+                        <a href="tel:+375293170320" class="footer__phone">+375 29 317 03 20</a>
+                        <a href="mailto:btasp@mail.ru" class="footer__email">btasp@mail.ru</a>
+                        <p class="footer__adress">Минск, ул. Украинская, 27, оф. 3, 2 этаж</p>
+                    </div>
+                </div>
+
+                <nav class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Навигация <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <a href="proekty.html" class="footer__nav-link">Проекты</a>
+                        <a href="o-kompanii.html" class="footer__nav-link">О компании</a>
+                        <a href="kontakty.html" class="footer__nav-link">Контакты</a>
+                    </div>
+                </nav>
+
+                <div class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Связаться с нами <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <p class="footer__title">Свяжитесь с нами</p>
+                        <hr>
+                        <p class="footer__text">
+                            Получите консультацию и расчет вашего объекта бесплатно
+                        </p>
+                        <a href="#" class="footer__link">Оставить заявку <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-bottom__text">
+                    © 2026 БелТАСП. Все права защищены.
+                </p>
+                <div class="footer-bottom__link-box">
+                    <a href="privacy-policy.html" class="footer-bottom__link">
+                        Политика конфиденциальности
+                    </a>
+                    <a href="https://t.me/getmoneyfucckfame" class="footer-bottom__link">
+                        Разработка сайта
+                    </a>
+                </div>
+                <div class="footer-bottom__link-box">
+                    <a href="https://t.me/AlexandrRED17" class="footer-bottom__link">
+                        Telegram
+                    </a>
+                    <a href="viber://chat?number=+375293170320" class="footer-bottom__link">
+                        Viber
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="js/main.min.js"></script>
+
+</body>
+</html>

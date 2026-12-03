@@ -1,1 +1,17 @@
-<svg width="30" height="30" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><filter color-interpolation-filters="sRGB" x="-23.025" y="-16.01" width="25.025" height="18.01" id="a"><feFlood flood-opacity="0" result="BackgroundImageFix_1"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" in="SourceAlpha"/><feOffset dy="4"/><feGaussianBlur stdDeviation="2"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.251 0"/><feBlend in2="BackgroundImageFix_1" result="Shadow_2"/><feBlend in="SourceGraphic" in2="Shadow_2" result="Shape_3"/></filter></defs><path d="M23.995 0a1 1 0 00-.688.303L8.016 15.596 1.722 9.303a1 1 0 10-1.415 1.414l7 7a1 1 0 001.415 0l16-16A1 1 0 0023.994 0z" fill="#E9652B" filter="url(#a)" transform="translate(2.985 5.99)"/></svg>
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter color-interpolation-filters="sRGB" x="-23.025" y="-16.01" width="25.025" height="18.01" id="filter_1">
+      <feFlood flood-opacity="0" result="BackgroundImageFix_1" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0" in="SourceAlpha" />
+      <feOffset dx="0" dy="4" />
+      <feGaussianBlur stdDeviation="2" />
+      <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.251 0" />
+      <feBlend mode="normal" in2="BackgroundImageFix_1" result="Shadow_2" />
+      <feBlend mode="normal" in="SourceGraphic" in2="Shadow_2" result="Shape_3" />
+    </filter>
+  </defs>
+  <g>
+    <path d="M23.995 0.000437737C23.7352 0.00817871 23.4886 0.116758 23.3075 0.303172C23.3075 0.303172 8.01451 15.5961 8.01451 15.5961C8.01451 15.5961 1.72154 9.30317 1.72154 9.30317C1.47072 9.04194 1.09827 8.93671 0.747834 9.02807C0.397397 9.11943 0.123728 9.3931 0.0323701 9.74353C-0.0589876 10.094 0.0462418 10.4664 0.307475 10.7172C0.307475 10.7172 7.30747 17.7172 7.30747 17.7172C7.698 18.1076 8.33101 18.1076 8.72154 17.7172C8.72154 17.7172 24.7215 1.71723 24.7215 1.71723C25.0173 1.42974 25.1062 0.990169 24.9455 0.610322C24.7847 0.230474 24.4073 -0.0117211 23.995 0.000437737C23.995 0.000437737 23.995 0.000437737 23.995 0.000437737Z" fill="#E9652B" filter="url(#filter_1)" transform="translate(2.985 5.99)" />
+  </g>
+</svg>
