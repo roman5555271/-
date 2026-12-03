@@ -2420,17 +2420,28 @@ hr {
     height: -moz-max-content;
     height: max-content;
   }
+  .hero-bottom__item-box {
+    gap: 15px;
+  }
+  .hero-bottom__inner {
+    padding-bottom: 30px;
+  }
   .hero-bottom__item {
-    border: 1px solid rgba(255, 255, 255, 0.2);
     border-bottom: none;
     width: 50%;
     margin-top: 20px;
+    background-color: rgba(20, 18, 16, 0.32);
+    backdrop-filter: blur(6px);
+    border-radius: 15px;
+  }
+  .hero-bottom__item:hover {
+    background: rgba(233, 101, 43, 0.62);
   }
   .hero-bottom__item:first-child {
-    border-left: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
   }
   .hero-bottom__item:last-child {
-    border-right: none;
+    border: 1px solid rgba(255, 255, 255, 0.2);
   }
   .control__items {
     -ms-grid-columns: 1fr;
@@ -2565,6 +2576,7 @@ hr {
 }
 @media (max-width: 525px) {
   .hero-bottom__item-box {
+    margin-top: 20px;
     display: -ms-grid;
     display: grid;
     -ms-grid-columns: 1fr;
