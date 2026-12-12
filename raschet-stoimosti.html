@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Расчёт стоимости фасадных и строительных работ | БелТАСП</title>
+    <meta name="description" content="Оставьте заявку на предварительный расчёт стоимости фасадных работ, строительства, проектирования или реконструкции">
+    <link rel="canonical" href="https://beltasp.by/raschet-stoimosti.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__inner">
+            <a href="index.html" class="header__logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 30 30" fill="none">
+                    <path d="M3.75 21.25L15 27.5L26.25 21.25V17.5L15 23.75L3.75 17.5V13.75L15 20L26.25 13.75V10L15 16.25L3.75 10L15 3.75L21.7725 7.5125"
+                          stroke="url(#paint0_linear_437_4)" stroke-width="2" stroke-linecap="round"
+                          stroke-linejoin="round"/>
+                    <defs>
+                        <linearGradient id="paint0_linear_437_4" x1="15" y1="3.75" x2="15" y2="27.5"
+                                        gradientUnits="userSpaceOnUse">
+                            <stop offset="0.245192" stop-color="#EFEDEF"/>
+                            <stop offset="0.913462" stop-color="#6EAD3A"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <div class="header__logo-text-box">
+                    <p class="header__logo-title">
+                        БелТАСП
+                    </p>
+                    <p class="header__logo-subtitle">
+                        Строительная компания, Минск
+                    </p>
+                </div>
+            </a>
+            <div class="header__btn-box">
+                <a href="organizatsiyam.html" class="header__btn">
+                    Организациям
+                </a>
+                <a href="fizicheskim-litsam.html" class="header__btn">
+                    Физлицам
+                </a>
+            </div>
+            <nav class="nav">
+                <a href="proekty.html" class="nav__item">
+                    Проекты
+                </a>
+                <a href="o-kompanii.html" class="nav__item">
+                    О компании
+                </a>
+                <a href="kontakty.html" class="nav__item">
+                    Контакты
+                </a>
+            </nav>
+            <div class="header__link-box">
+                <a href="tel:+375297087245" class="header__link">
+                    +375 29 708 72 45
+                </a>
+                <a href="vakansii.html" class="header__link">
+                    Вакансии
+                </a>
+                <a href="#" class="header__link">
+                    Обсудить объект
+                </a>
+            </div>
+            <button class="burger" id="burger" aria-label="Меню">
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="menu" id="menu">
+                <nav class="menu__nav">
+                    <a href="proekty.html" class="nav__item">
+                        Проекты
+                    </a>
+                    <a href="o-kompanii.html" class="nav__item">
+                        О компании
+                    </a>
+                    <a href="kontakty.html" class="nav__item">
+                        Контакты
+                    </a>
+                </nav>
+                <a href="tel:+375297087245" class="header__link">
+                    +375 29 708 72 45
+                </a>
+                <a href="vakansii.html" class="header__link">
+                    Вакансии
+                </a>
+                <a href="#" class="header__link">
+                    Обсудить объект
+                </a>
+                <div class="menu__btn-box">
+                    <a href="organizatsiyam.html" class="header__btn">
+                        Организациям
+                    </a>
+                    <a href="fizicheskim-litsam.html" class="header__btn">
+                        Физлицам
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<section class="hero-page">
+    <div class="container">
+        <div class="hero-page__inner">
+            <div class="breadcrumbs">
+                <a href="index.html" class="breadcrumbs__link">
+                    Главная
+                </a>
+                <span> / </span>
+                <p class="breadcrumbs__position">
+                    Расчёт стоимости
+                </p>
+            </div>
+            <div class="hero-page__content">
+                <h1 class="hero-page__title">
+                    Расчёт <span>стоимости работ</span>
+                </h1>
+                <p class="hero-page__text">
+                    Получите предварительную оценку с учётом площади, типа работ и особенностей вашего объекта
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="calc">
+    <div class="container">
+        <div class="calc__inner">
+            <div class="calc__content">
+                <h2 class="calc__title">
+                    Калькулятор стоимости
+                </h2>
+                <p class="calc__text">
+                    Заполните форму — и мы подготовим предварительный расчёт в кратчайшие сроки
+                </p>
+                <div class="calc__filters">
+                    <button type="button" class="calc__filter calc__filter--active" data-work="facade" data-area-label="Площадь фасада, м²" aria-pressed="true">
+                        Фасадные работы
+                    </button>
+                    <button type="button" class="calc__filter" data-work="build" data-area-label="Площадь объекта, м²" aria-pressed="false">
+                        Строительство зданий
+                    </button>
+                    <button type="button" class="calc__filter" data-work="design" data-area-label="Проектируемая площадь, м²" aria-pressed="false">
+                        Проектирование
+                    </button>
+                    <button type="button" class="calc__filter" data-work="reconstruction" data-area-label="Площадь реконструкции, м²" aria-pressed="false">
+                        Реконструкция
+                    </button>
+                </div>
+            </div>
+            <form action="#" class="calc__form">
+                <input type="hidden" name="work" value="Фасадные работы">
+                <label class="calc__label" for="calc-area">Площадь фасада, м²</label>
+                <input type="text" class="calc__input" id="calc-area" name="area" inputmode="decimal" placeholder="Например, 1000" required>
+                <fieldset class="calc__group" data-work="facade">
+                        <label class="calc__label" for="calc-facade-type">Вид фасадных работ</label>
+                        <select class="calc__select" id="calc-facade-type" name="facade-type" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Утепление фасада</option>
+                            <option>Декоративная штукатурка «Корник»</option>
+                            <option>Отделка «Кирпич»</option>
+                            <option>Ремонт фасада</option>
+                            <option>Нужна консультация</option>
+                        </select>
+                        <label class="calc__label" for="calc-insulation">Материал утепления</label>
+                        <select class="calc__select" id="calc-insulation" name="insulation" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Минеральная вата</option>
+                            <option>Пенопласт</option>
+                            <option>Пеноплекс</option>
+                            <option>Утепление не нужно</option>
+                            <option>Нужна консультация</option>
+                        </select>
+                        <label class="calc__label" for="calc-facade-floors">Этажность</label>
+                        <select class="calc__select" id="calc-facade-floors" name="facade-floors" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>1</option>
+                            <option>2–3</option>
+                            <option>4–9</option>
+                            <option>10 и более</option>
+                        </select>
+                </fieldset>
+                <fieldset class="calc__group" data-work="build" hidden disabled>
+                        <label class="calc__label" for="calc-wall-material">Материал стен</label>
+                        <select class="calc__select" id="calc-wall-material" name="wall-material" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Кирпич</option>
+                            <option>Газосиликатные блоки</option>
+                            <option>Монолитный железобетон</option>
+                            <option>Каркас</option>
+                            <option>Нужна консультация</option>
+                        </select>
+                        <label class="calc__label" for="calc-build-floors">Этажность</label>
+                        <select class="calc__select" id="calc-build-floors" name="build-floors" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>1</option>
+                            <option>2–3</option>
+                            <option>4–9</option>
+                            <option>10 и более</option>
+                        </select>
+                        <label class="calc__label" for="calc-project-docs">Есть ли проект?</label>
+                        <select class="calc__select" id="calc-project-docs" name="project-docs" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Да, есть готовый проект</option>
+                            <option>Есть эскиз или идея</option>
+                            <option>Проекта нет</option>
+                        </select>
+                </fieldset>
+                <fieldset class="calc__group" data-work="design" hidden disabled>
+                        <label class="calc__label" for="calc-design-section">Что нужно спроектировать</label>
+                        <select class="calc__select" id="calc-design-section" name="design-section" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Архитектурные решения</option>
+                            <option>Конструкции</option>
+                            <option>Инженерные сети</option>
+                            <option>Полный комплект документации</option>
+                        </select>
+                        <label class="calc__label" for="calc-design-data">Исходные данные</label>
+                        <select class="calc__select" id="calc-design-data" name="design-data" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Есть техническое задание</option>
+                            <option>Есть эскиз или чертежи</option>
+                            <option>Пока ничего нет</option>
+                        </select>
+                </fieldset>
+                <fieldset class="calc__group" data-work="reconstruction" hidden disabled>
+                        <label class="calc__label" for="calc-reconstruction-type">Вид реконструкции</label>
+                        <select class="calc__select" id="calc-reconstruction-type" name="reconstruction-type" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>Перепланировка</option>
+                            <option>Пристройка или надстройка</option>
+                            <option>Усиление конструкций</option>
+                            <option>Капитальный ремонт</option>
+                            <option>Нужна консультация</option>
+                        </select>
+                        <label class="calc__label" for="calc-building-year">Когда построено здание</label>
+                        <select class="calc__select" id="calc-building-year" name="building-year" required>
+                            <option value="" disabled selected hidden>Выберите вариант</option>
+                            <option>До 1970 года</option>
+                            <option>1970–2000 годы</option>
+                            <option>После 2000 года</option>
+                            <option>Не знаю</option>
+                        </select>
+                </fieldset>
+                <label class="calc__label" for="calc-building">
+                    Тип здания
+                </label>
+                <select class="calc__select" id="calc-building" name="building" required>
+                    <option value="" disabled selected hidden>Выберите тип</option>
+                    <option class="calc__option">
+                        Жилые здания
+                    </option>
+                    <option class="calc__option">
+                        Общественные здания
+                    </option>
+                    <option class="calc__option">
+                        Образовательные здания
+                    </option>
+                    <option class="calc__option">
+                        Коммерческие здания
+                    </option>
+                    <option class="calc__option">
+                        Промышленные здания
+                    </option>
+                </select>
+                <label class="calc__label" for="calc-name">
+                    Ваше имя
+                </label>
+                <input type="text" class="calc__input" id="calc-name" name="name" autocomplete="name" placeholder="Как к вам обращаться" required>
+                <label class="calc__label" for="calc-phone">
+                    Телефон
+                </label>
+                <input class="calc__input" id="calc-phone" type="tel" name="phone" placeholder="+375 (__) ___-__-__" pattern="\+375 \(\d{2}\) \d{3}-\d{2}-\d{2}" title="Введите номер в формате +375 (29) 123-45-67" autocomplete="tel" required="">
+                <button class="calc__btn" type="submit">
+                    Получить расчёт →
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+<section class="vacancy-faq">
+    <div class="container">
+        <div class="vacancy-faq__inner">
+            <div class="title-box">
+                <h2 class="title">
+                    Вопросы о расчёте стоимости
+                </h2>
+            </div>
+            <div class="vacancy-faq__items">
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Можно ли рассчитать стоимость по фотографиям? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Фотографии помогают предварительно оценить объём работ, отправить их можно на btasp@mail.ru. Точная стоимость определяется после уточнения объёмов
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Как рассчитывается стоимость строительных и фасадных работ? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Стоимость определяется индивидуально с учётом типа объекта, площади, сложности работ, используемых материалов, технических требований и сроков реализации. После изучения предоставленной информации специалисты подготовят предварительную оценку
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Какие данные необходимы для расчёта стоимости? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Для предварительной оценки желательно указать тип объекта, его местоположение, площадь и перечень необходимых работ. Если имеются проектная документация, чертежи или техническое задание, их можно приложить к заявке
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Можно ли рассчитать стоимость без готового проекта? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Да. Вы можете отправить заявку даже при отсутствии готовой проектной документации. Специалисты уточнят исходные данные и определят, какая информация потребуется для дальнейшего расчёта
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Сколько времени занимает подготовка расчёта? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Срок зависит от сложности объекта, объёма работ и полноты предоставленной информации. После рассмотрения заявки специалисты сообщат предполагаемые сроки подготовки расчёта
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Можно ли рассчитать стоимость только фасадных работ? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Да. Вы можете запросить отдельный расчёт фасадных работ, указав площадь, тип здания, предполагаемые материалы и необходимые виды работ
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Можно ли приложить проектную документацию к заявке? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Да. Вы можете приложить чертежи, техническое задание, спецификации и другие материалы, которые помогут точнее оценить объём и особенности предстоящих работ
+                    </p>
+                </div>
+                <div class="vacancy-faq__item">
+                    <button class="vacancy-faq__btn" type="button" aria-expanded="false">
+                        Является ли предварительный расчёт окончательной стоимостью? <span>+</span>
+                    </button>
+                    <p class="vacancy-faq__text" aria-hidden="true">
+                        Нет. Предварительная оценка носит ориентировочный характер. Итоговая стоимость определяется после изучения документации, уточнения объёмов и согласования состава работ
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__inner">
+            <div class="footer__items">
+                <div class="footer__item">
+                    <a href="index.html" class="header__logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 30 30"
+                             fill="none">
+                            <path d="M3.75 21.25L15 27.5L26.25 21.25V17.5L15 23.75L3.75 17.5V13.75L15 20L26.25 13.75V10L15 16.25L3.75 10L15 3.75L21.7725 7.5125"
+                                  stroke="url(#paint0_linear_437_4)" stroke-width="2" stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <defs>
+                                <linearGradient id="paint0_linear_437_4" x1="15" y1="3.75" x2="15" y2="27.5"
+                                                gradientUnits="userSpaceOnUse">
+                                    <stop offset="0.245192" stop-color="#EFEDEF"/>
+                                    <stop offset="0.913462" stop-color="#6EAD3A"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <div class="header__logo-text-box">
+                            <p class="header__logo-title">
+                                БелТАСП
+                            </p>
+                            <p class="header__logo-subtitle">
+                                Строительная компания, Минск
+                            </p>
+                        </div>
+                    </a>
+                </div>
+                <div class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Контакты <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <a href="tel:+375297087245" class="footer__phone">+375 29 708 72 45</a>
+                        <a href="tel:+375293170320" class="footer__phone">+375 29 317 03 20</a>
+                        <a href="mailto:btasp@mail.ru" class="footer__email">btasp@mail.ru</a>
+                        <p class="footer__adress">Минск, ул. Украинская, 27, оф. 3, 2 этаж</p>
+                    </div>
+                </div>
+
+                <nav class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Навигация <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <a href="proekty.html" class="footer__nav-link">Проекты</a>
+                        <a href="o-kompanii.html" class="footer__nav-link">О компании</a>
+                        <a href="kontakty.html" class="footer__nav-link">Контакты</a>
+                    </div>
+                </nav>
+
+                <div class="footer__item">
+                    <button type="button" class="footer__btn" aria-expanded="false">
+                        Связаться с нами <span class="footer__btn-icon"></span>
+                    </button>
+                    <div class="footer__content">
+                        <p class="footer__title">Свяжитесь с нами</p>
+                        <hr>
+                        <p class="footer__text">
+                            Получите консультацию и расчет вашего объекта бесплатно
+                        </p>
+                        <a href="#" class="footer__link">Оставить заявку <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-bottom__text">
+                    © 2026 БелТАСП. Все права защищены
+                </p>
+                <div class="footer-bottom__link-box">
+                    <a href="privacy-policy.html" class="footer-bottom__link">
+                        Политика конфиденциальности
+                    </a>
+                    <a href="https://t.me/getmoneyfucckfame" class="footer-bottom__link">
+                        Разработка сайта
+                    </a>
+                </div>
+                <div class="footer-bottom__link-box">
+                    <a href="https://t.me/AlexandrRED17" class="footer-bottom__link">
+                        Telegram
+                    </a>
+                    <a href="viber://chat?number=+375293170320" class="footer-bottom__link">
+                        Viber
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+<script src="js/main.min.js"></script>
+
+</body>
+</html>
